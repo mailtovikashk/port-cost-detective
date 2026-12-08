@@ -25,3 +25,8 @@ df["cost"]	from the table, pick the column named cost
 .sum()	run the add-up action
 .round(2)	run the rounding action
 df[ ...filter... ]	from the table, pick the rows that pass the test
+
+pivot (like Excel): df.pivot_table(index="rows", columns="cols", values="cost", aggfunc="sum")
+"#" at line start = Python ignores it (a note, not code)
+Terminal = commands (cd, ls, git, python file.py). File = Python code.
+Ctrl+C = cancel anything stuck in terminal

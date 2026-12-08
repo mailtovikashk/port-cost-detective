@@ -34,3 +34,8 @@ port_stats = df.groupby("port")["cost"].agg(["sum", "mean", "count", "max", "min
 
 vessel_spend = df.groupby("vessel")["cost"].sum(). sort_values(ascending=False)
 print(vessel_spend)
+
+
+# Step 31: "Make a pivot table with vessels as rows, months as columns, showing the average cost. Save it as vessel_pivot and print it."
+pivot = df.pivot_table(index="port", columns="month", values="cost", aggfunc="sum")
+print(pivot)
